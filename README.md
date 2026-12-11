@@ -6,6 +6,6 @@ Lightweight .NET application, which signals a video playing to Microsoft Windows
 
 No configuration is required for executing the application.
 
-## Disclaimer
+## License
 
-Use of this application is on your own risk.
+This project is licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) for the full license text.
